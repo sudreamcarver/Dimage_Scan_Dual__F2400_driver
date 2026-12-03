@@ -3,8 +3,7 @@
 English | [简体中文](docs/README.zh-CN.md)
 
 A standalone C11 userspace driver for the Minolta Dimage Scan Dual / F-2400
-(INQUIRY identity: `Minolta #2882 1.10`). It communicates with the scanner through
-Linux SG_IO and the system's AM53C974 driver.
+(INQUIRY identity: `Minolta #2882 1.10`).
 
 Acquisition, initialization, automatic exposure, calibration, tone curves, pixel
 reconstruction, PNG/TIFF I/O, rotation, verification, and scan orchestration are
